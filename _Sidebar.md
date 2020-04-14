@@ -1,1 +1,0 @@
-[Home](https://github.com/NioiOtaku/S-Alert/wiki/)
